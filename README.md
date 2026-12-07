@@ -78,9 +78,11 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sushmitha-SK&show_icons=true&theme=radical&bg_color=0D1117&hide_border=true" />
-  <img height="180em" src="https://streak-stats.demolab.com/?user=Sushmitha-SK&theme=radical&background=0D1117&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sushmitha-SK&layout=compact&theme=radical&bg_color=0D1117&hide_border=true" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Sushmitha-SK&show_icons=true&theme=radical&bg_color=0D1117&hide_border=true&count_private=true" alt="Sushmitha's GitHub Stats"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sushmitha-SK&layout=compact&theme=radical&bg_color=0D1117&hide_border=true" alt="Top Languages"/>
+</p>
+<p align="center">
+  <img height="180em" src="https://streak-stats.demolab.com?user=Sushmitha-SK&theme=radical&background=0D1117&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
